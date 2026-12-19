@@ -2,10 +2,8 @@ import React from 'react';
 import * as THREE from 'three';
 import { useTexture } from '@react-three/drei';
 import { Geometry, Base, Subtraction } from '@react-three/csg';
-import type { FurnitureItem } from '../types';
 import { useRoomStore } from '../store';
 
-const FLOOR_COLOR = '#e2e8f0';
 
 export default function Room() {
   const dimensions = useRoomStore((state) => state.dimensions);

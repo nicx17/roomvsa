@@ -1,4 +1,3 @@
-import React from 'react';
 import Scene from './components/Scene';
 import ControlPanel from './components/ControlPanel';
 import Loader from './components/Loader';

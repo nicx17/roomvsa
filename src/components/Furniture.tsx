@@ -22,9 +22,10 @@ const ItemRenderer = ({
   updateItem: (id: string, updates: Partial<FurnitureItem>) => void;
   themeData: any;
   dimensions: { width: number; length: number; height: number };
+  windowTint: string;
+  windowOpacity: number;
 }) => {
   const [groupObj, setGroupObj] = useState<THREE.Group | null>(null);
-  const meshRef = useRef<THREE.Mesh>(null);
   const doorHingeRef = useRef<THREE.Group>(null);
   const windowLeftHingeRef = useRef<THREE.Group>(null);
   const windowRightHingeRef = useRef<THREE.Group>(null);
@@ -53,7 +54,6 @@ const ItemRenderer = ({
       : item.woodType === 'white'
         ? textures.white
         : textures.oak;
-  const woodColor = item.color || '#ffffff';
 
   useFrame((_, delta) => {
     if (doorHingeRef.current) {
@@ -119,7 +119,6 @@ const ItemRenderer = ({
 
       const roomW = dimensions.width;
       const roomL = dimensions.length;
-      const wallT = 0.5;
 
       const isFloorItem = [
         'wardrobe',

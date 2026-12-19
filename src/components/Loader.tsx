@@ -1,9 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useProgress } from '@react-three/drei';
 import { Loader2 } from 'lucide-react';
 
 export default function Loader() {
-  const { active, progress, errors, item, loaded, total } = useProgress();
+  const { active, progress, item } = useProgress();
   const [show, setShow] = useState(true);
 
   // Smooth out the disappearance so it doesn't just flash out

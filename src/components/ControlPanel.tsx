@@ -10,7 +10,7 @@ import {
   Download,
   Upload,
 } from 'lucide-react';
-import type { FurnitureItem, ItemType } from '../types';
+import type { ItemType } from '../types';
 import { configSchema } from '../schema';
 import { useRoomStore } from '../store';
 
@@ -40,7 +40,6 @@ export default function ControlPanel() {
   const windowOpacity = useRoomStore((state) => state.windowOpacity);
   const setWindowOpacity = useRoomStore((state) => state.setWindowOpacity);
   const items = useRoomStore((state) => state.items);
-  const setItems = useRoomStore((state) => state.setItems);
   const selectedId = useRoomStore((state) => state.selectedId);
   const updateItem = useRoomStore((state) => state.updateItem);
   const addItem = useRoomStore((state) => state.addItem);
