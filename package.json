@@ -20,7 +20,7 @@
     "three": "^0.187.0",
     "three-bvh-csg": "^0.0.19",
     "zod": "^4.6.7",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261217.1",
